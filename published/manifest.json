@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "1.5.7",
-  "publishedUtc": "2026-11-11T14:11:16.8083683Z",
+  "packVersion": "1.5.8",
+  "publishedUtc": "2026-11-17T09:30:55.8751827Z",
   "baseUrl": "https://github.com/SYNTAX-DCS/Pixelstorm-Mods/releases/download/pack-1.2.0",
   "mods": [
     {
@@ -335,7 +335,7 @@
       "id": "f-16i-sufa",
       "name": "F-16I Sufa (DCMii)",
       "author": "DCMii",
-      "version": "4.1.0",
+      "version": "4.2.0",
       "summary": "DCMii\u0027s F-16I Sufa, with six F-16D two-seaters including the Barak, all with DCS\u0027s own DTC cartridges and the Sniper pod. The pack\u0027s copy leaves out DCMii\u0027s changes to the standard F-16C, so the stock Viper stays as ED made it. It goes into your DCS installation, so press Disable All before you join a server that checks your files. Flying one needs the F-16C module.",
       "targets": [
         "Install/CoreMods/aircraft/F-16C",
@@ -343,32 +343,32 @@
       ],
       "requires": [],
       "selfId": "",
-      "bytes": 6673178624,
-      "files": 2100,
+      "bytes": 6830011114,
+      "files": 3322,
       "parts": [
         {
-          "name": "f-16i-sufa-1.5.6.zip.part01",
+          "name": "f-16i-sufa-1.5.8.zip.part01",
           "bytes": 1610612736,
-          "sha256": "bec8710e989862dbbc52c72f6970cb8dcbe1d66410c79db29c69c6493be1f865"
+          "sha256": "1eff1c6945817002956dc1f85823c61f37b37d01a625d6e5860710edfbf8c531"
         },
         {
-          "name": "f-16i-sufa-1.5.6.zip.part02",
+          "name": "f-16i-sufa-1.5.8.zip.part02",
           "bytes": 1610612736,
-          "sha256": "5fee65e57005c16c7d7435f388167ebbf0153d842c26c7ea1b58ba44c0579e9e"
+          "sha256": "ff5fcf7fe87a9a2baf303192b6e9fd721fdda7603f0e6fbf2e0f73291cb14beb"
         },
         {
-          "name": "f-16i-sufa-1.5.6.zip.part03",
+          "name": "f-16i-sufa-1.5.8.zip.part03",
           "bytes": 1610612736,
-          "sha256": "247bcc4f89370cdaa2a082cb3bc4590f000e769b938e7d9212996e5160889c69"
+          "sha256": "478b9760eff927a69b23fb2e610f064434b12b61e0ff879a761caaf3a67f7192"
         },
         {
-          "name": "f-16i-sufa-1.5.6.zip.part04",
-          "bytes": 1316041799,
-          "sha256": "6a7450b43ae1cd21db9958ad02b8b90fb01ebaa8e46ba05954844f2ef2d41504"
+          "name": "f-16i-sufa-1.5.8.zip.part04",
+          "bytes": 1416422257,
+          "sha256": "c0c0deb0458ea04cd20294df321641dda0b155d77694df4e340c24180e995e90"
         }
       ],
-      "archiveSha256": "28e2df7d9be7b128623f5a0bce4a30d08a7812db01eae40b0363d4f46dc0c57d",
-      "downloadBytes": 6147880007,
+      "archiveSha256": "a2d7b66b8241af3185b5fa1012bf342a29af8457b3c1318e0dab09523a4cc688",
+      "downloadBytes": 6248260465,
       "originals": {
         "CoreMods/aircraft/F-16C/entry.lua": "dbe9622fe96baeda5ce9d676999ea57e97df9ad562b0f75ec666d47d484bd62c",
         "Mods/aircraft/F-16C/entry.lua": "32b6a51f7a3a72a0a5c1a612d81a4681b177ac5d47b35bd384a6c69a5aedd960"

@@ -63,7 +63,7 @@ only matters on a server that checks your files (see below).
 | GBU-39 SDB bomb, downloaded from Haack (see below; optional, Modern F-15E users skip it) | Haack |
 | Modern Missiles: AIM-120D and AIM-9X-2+ (adapted for DCS 2.9.31, see below) | Nightstorm |
 
-The packed aircraft come to 6,970 files, 23.55 GB once installed, 16.61 GB to download. You do
+The packed aircraft come to 8,611 files, 25.14 GB once installed, 17.60 GB to download. You do
 not have to take all of them; tick only the ones you want.
 
 **These aircraft are their authors' work, not ours.** They are packed here as their authors
@@ -137,16 +137,21 @@ how the new aircraft get added. If DCS is in `C:\Program Files`, Windows asks fo
 when you press Apply. Disable All puts ED's two files back. While it is on, a server that checks your files can refuse you
 (see below).
 
-The pack's copy is DCMii's 4.1.0. All seven jets load DCS's own DTC cartridges, and they can
-carry DCS's own AN/AAQ-33 Sniper pod as well as the Litening. It has these differences:
+The pack's copy is DCMii's 4.2.0. All seven jets load DCS's own DTC cartridges, and they can
+carry DCS's own AN/AAQ-33 Sniper pod as well as the Litening. New in 4.2.0, a two-seater with a
+pair of wing tanks carries the real F-16D's total fuel, 625 kg less than a single-seater. That
+only holds for loadouts built fresh: old missions and saved loadouts keep the single-seat
+figure. It has these differences:
 
 - DCMii's rework of the standard F-16C is left out, its cockpit and exterior model included, so
   a stock F-16C stays as ED made it.
+- DCMii's native code is left out: the three DLLs that 4.2.0 adds. Without them the GBU-39 and
+  GBU-53 are not offered, and the new cockpit features that run on that code stay off.
 - The crew sync for two pilots in one jet is left out, because it replaces one of DCS's own
-  multiplayer scripts, and so is the rear-seat HUD repeater, which is a DLL. The pack's copy is
-  for one pilot per jet.
-- DCMii's optional add-ons are left out: SPICE-2000, AGM-154B, Python-5, the AN/AAQ-33 pod and
-  the PW-229 engine sounds.
+  multiplayer scripts. So are the rear-seat HUD repeater, which is a DLL, and the crew-figure
+  script 4.2.0 puts in DCS's own `Scripts\Hooks` folder. The pack's copy is for one pilot per jet.
+- DCMii's optional add-ons are left out: SPICE-2000, AGM-154B, Python-5, Modern AMRAAM, the
+  AN/AAQ-33 pod and the PW-229 engine sounds.
 - Nine cockpit textures are renamed and two fuel tank textures are left out. They had the same
   names as DCS's own, so they could repaint the stock F-16C's cockpit and fuel tanks.
 
