@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "1.5.10",
-  "publishedUtc": "2026-11-29T07:18:55.411482Z",
+  "packVersion": "1.5.11",
+  "publishedUtc": "2026-11-29T07:41:56.7267781Z",
   "baseUrl": "https://github.com/SYNTAX-DCS/Pixelstorm-Mods/releases/download/pack-1.2.0",
   "mods": [
     {
@@ -88,6 +88,37 @@
       ],
       "archiveSha256": "614047fd3592f8aa92137c547e2abba4bebeb30aaf77ab65bf30db3fc19bdb3d",
       "downloadBytes": 1388891812,
+      "originals": {},
+      "fromAuthor": []
+    },
+    {
+      "id": "f-15ex",
+      "name": "F-15EX Eagle II",
+      "author": "Spino",
+      "version": "3.5.3",
+      "summary": "The F-15EX, the F-15EX with conformal tanks and the F-15IA. It comes with no outside model: once it is installed, run the F-15EX Model Builder in its Tools folder (Saved Games\\DCS\\Mods\\aircraft\\F-15EX V3\\Tools). It builds the jets from DCS\u0027s F-15E, so it needs the F-15E module. Run it again after each update.",
+      "targets": [
+        "Mods/aircraft/F-15EX V3",
+        "Scripts/Hooks/F15EX_HMD_hook.lua"
+      ],
+      "requires": [],
+      "selfId": "F15EX",
+      "bytes": 5410132190,
+      "files": 1723,
+      "parts": [
+        {
+          "name": "f-15ex-1.5.11.zip.part01",
+          "bytes": 1610612736,
+          "sha256": "c070b206b5f297874b0d660a07e91efc364e9422bb9cfc4ffee44fb2f08d8d1c"
+        },
+        {
+          "name": "f-15ex-1.5.11.zip.part02",
+          "bytes": 1253139748,
+          "sha256": "b9a03f5dfefed24bfdacaae5c7de485b28afe12f73c6874aa21a7295a20b9987"
+        }
+      ],
+      "archiveSha256": "3b9096dad1a3197020e304d0c375d71833b5d7b3b80c8e78a4a33e429d24c9e2",
+      "downloadBytes": 2863752484,
       "originals": {},
       "fromAuthor": []
     },

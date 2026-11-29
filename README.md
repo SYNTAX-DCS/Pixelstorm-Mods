@@ -51,6 +51,7 @@ only matters on a server that checks your files (see below).
 | Su-30 FlankerEx (CWS) | Codename Flanker |
 | Su-35S (EFM) | Codename Flanker |
 | F-22A Raptor (MK II EFM) | GrinnelliDesigns, EFM by BHOOP Studios |
+| F-15EX Eagle II and F-15IA (needs the F-15E module for its model, see below) | Spino and team |
 | Su-34 Red Flag Fighters | awentyy, alexey1111 |
 | Rafale B, C, M and BM | FR-3D Studio |
 | Rafale engine sounds (optional) | FR-3D Studio |
@@ -63,7 +64,7 @@ only matters on a server that checks your files (see below).
 | GBU-39 SDB bomb, downloaded from Haack (see below; optional, Modern F-15E users skip it) | Haack |
 | Modern Missiles: AIM-120D and AIM-9X-2+ (adapted for DCS 2.9.32, see below) | Nightstorm |
 
-The packed aircraft come to 9,214 files, 26.35 GB once installed, 17.77 GB to download. You do
+The packed aircraft come to 10,937 files, 31.39 GB once installed, 20.44 GB to download. You do
 not have to take all of them; tick only the ones you want.
 
 **These aircraft are their authors' work, not ours.** They are packed here as their authors
@@ -111,6 +112,28 @@ alone:
   pod hangs.
 - It's FR-3D's version 2.0. Their flight manual comes with it, in English and French: look in
   your Saved Games DCS folder under `Mods\aircraft\Rafale FR-3D Player\Doc`.
+
+### The F-15EX
+
+The F-15EX Eagle II mod is packed here with its authors' permission, as version 3.5.3. It has
+three jets, the F-15EX, the F-15EX with conformal fuel tanks and the F-15IA, each with its own
+flight model, cockpit and weapons.
+
+**It comes without an outside model.** Once the app has installed it, run the F-15EX Model
+Builder once. You'll find it in your Saved Games DCS folder under
+`Mods\aircraft\F-15EX V3\Tools\F-15EX Model Builder`. It builds the jets' outside models from
+DCS's F-15E, so it needs the F-15E module, and it writes them into the mod's own folder. An
+update to the F-15EX replaces that folder, so run the builder again after one. The authors'
+manual is in `Mods\aircraft\F-15EX V3\Manual`. The builder and the manual are the only things
+the pack moves: they sit inside the mod's folder, where DCS ignores them.
+
+It also has one script in `Saved Games\DCS\Scripts\Hooks`, F15EX_HMD_hook.lua, which passes
+mission data to the jet. The app puts it there with the aircraft and takes it out again with
+it.
+
+Already installed an F-15EX yourself? Remove any older one, such as "F-15EX V2.33", from
+`Saved Games\DCS\Mods\aircraft` first. If you have an "F-15EX V3" folder, the app finds it and
+offers to take charge of it.
 
 ### The Su-22M4
 
