@@ -64,7 +64,7 @@ only matters on a server that checks your files (see below).
 | GBU-39 SDB bomb, downloaded from Haack (see below; optional, Modern F-15E users skip it) | Haack |
 | Modern Missiles: AIM-120D and AIM-9X-2+ (adapted for DCS 2.9.32, see below) | Nightstorm |
 
-The packed aircraft come to 10,937 files, 31.39 GB once installed, 20.44 GB to download. You do
+The packed aircraft come to 10,919 files, 31.39 GB once installed, 20.44 GB to download. You do
 not have to take all of them; tick only the ones you want.
 
 **These aircraft are their authors' work, not ours.** They are packed here as their authors
@@ -115,7 +115,8 @@ alone:
 
 ### The F-15EX
 
-The F-15EX Eagle II mod is packed here with its authors' permission, as version 3.5.3. It has
+The F-15EX Eagle II mod is packed here with its authors' permission, as version 3.5.3 (its own
+files still call it 3.5.1, so that's what DCS shows). It has
 three jets, the F-15EX, the F-15EX with conformal fuel tanks and the F-15IA, each with its own
 flight model, cockpit and weapons.
 

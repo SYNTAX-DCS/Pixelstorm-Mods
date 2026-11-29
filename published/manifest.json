@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "packVersion": "1.5.11",
-  "publishedUtc": "2026-11-29T07:41:56.7267781Z",
+  "publishedUtc": "2026-11-29T07:50:47.2626928Z",
   "baseUrl": "https://github.com/SYNTAX-DCS/Pixelstorm-Mods/releases/download/pack-1.2.0",
   "mods": [
     {
@@ -103,22 +103,22 @@
       ],
       "requires": [],
       "selfId": "F15EX",
-      "bytes": 5410132190,
-      "files": 1723,
+      "bytes": 5409851926,
+      "files": 1705,
       "parts": [
         {
           "name": "f-15ex-1.5.11.zip.part01",
           "bytes": 1610612736,
-          "sha256": "c070b206b5f297874b0d660a07e91efc364e9422bb9cfc4ffee44fb2f08d8d1c"
+          "sha256": "9b5fb0ebb2714f6a6c484b24a87185994dc9a8605a334fc6653a81db85d4c956"
         },
         {
           "name": "f-15ex-1.5.11.zip.part02",
-          "bytes": 1253139748,
-          "sha256": "b9a03f5dfefed24bfdacaae5c7de485b28afe12f73c6874aa21a7295a20b9987"
+          "bytes": 1252971724,
+          "sha256": "1b8fb613a610ac30257f08317257b76313a91238086b4239056c9219186746b2"
         }
       ],
-      "archiveSha256": "3b9096dad1a3197020e304d0c375d71833b5d7b3b80c8e78a4a33e429d24c9e2",
-      "downloadBytes": 2863752484,
+      "archiveSha256": "bc4ef7e18215f62ec4ced93ec488de6597fb500838467b0022096b657942680c",
+      "downloadBytes": 2863584460,
       "originals": {},
       "fromAuthor": []
     },
