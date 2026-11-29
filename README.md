@@ -61,7 +61,7 @@ only matters on a server that checks your files (see below).
 | Super Hornet and Growler, downloaded from CJS (see below) | Chiller Juice Studios |
 | UH-60L Black Hawk, downloaded from Kinkku (see below) | Kinkku |
 | GBU-39 SDB bomb, downloaded from Haack (see below; optional, Modern F-15E users skip it) | Haack |
-| Modern Missiles: AIM-120D and AIM-9X-2+ (adapted for DCS 2.9.31, see below) | Nightstorm |
+| Modern Missiles: AIM-120D and AIM-9X-2+ (adapted for DCS 2.9.32, see below) | Nightstorm |
 
 The packed aircraft come to 8,611 files, 25.14 GB once installed, 17.60 GB to download. You do
 not have to take all of them; tick only the ones you want.
@@ -242,7 +242,10 @@ files instead, with these differences:
 Report problems to us, not to Nightstorm. If you installed Nightstorm's own download yourself,
 remove it first: the app will not lay its copy over it. It needs Pixelstorm Mods 0.2.1 or later.
 When a DCS update changes any of these missiles, the app will not switch them on again until the
-pack has caught up, so untick the row and press Apply until then.
+pack has caught up, so untick the row and press Apply until then. The pack caught up with DCS
+2.9.32 on 29 November. If the app refused them before that, switch them back on with app 0.4.2
+or later, which a 0.4.1 copy updates itself to when you open it. An older copy can put the old
+build back in.
 
 
 ---
