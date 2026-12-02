@@ -64,7 +64,7 @@ only matters on a server that checks your files (see below).
 | GBU-39 SDB bomb, downloaded from Haack (see below; optional, Modern F-15E users skip it) | Haack |
 | Modern Missiles: AIM-120D and AIM-9X-2+ (adapted for DCS 2.9.32, see below) | Nightstorm |
 
-The packed aircraft come to 10,919 files, 31.39 GB once installed, 20.44 GB to download. You do
+The packed aircraft come to 10,934 files, 31.76 GB once installed, 20.45 GB to download. You do
 not have to take all of them; tick only the ones you want.
 
 **These aircraft are their authors' work, not ours.** They are packed here as their authors

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "1.5.11",
-  "publishedUtc": "2026-11-29T07:50:47.2626928Z",
+  "packVersion": "1.5.12",
+  "publishedUtc": "2026-12-02T22:17:13.7730202Z",
   "baseUrl": "https://github.com/SYNTAX-DCS/Pixelstorm-Mods/releases/download/pack-1.2.0",
   "mods": [
     {
@@ -183,24 +183,24 @@
       "id": "mrtt-phenix-fr3d",
       "name": "A330 MRTT Phenix (tanker)",
       "author": "FR-3D Studio",
-      "version": "1.10",
+      "version": "1.3",
       "summary": "Airbus A330 MRTT Phenix tanker, in a boom and a probe-and-drogue version. AI only.",
       "targets": [
         "Mods/aircraft/MRTT-Phenix-FR3D"
       ],
       "requires": [],
       "selfId": "MRTT_Phenix_FR3D",
-      "bytes": 911281572,
-      "files": 121,
+      "bytes": 1305433064,
+      "files": 136,
       "parts": [
         {
-          "name": "mrtt-phenix-fr3d-1.2.0.zip.part01",
-          "bytes": 126400854,
-          "sha256": "09ec469defc7711457fa629fb0f8cf9ee6988e813f268195fa24524aacff9663"
+          "name": "mrtt-phenix-fr3d-1.5.12.zip.part01",
+          "bytes": 145660645,
+          "sha256": "570d412b7041bacc1cb7e01b2468518cf4c87540e0342662f4d3ae5670aceac3"
         }
       ],
-      "archiveSha256": "09ec469defc7711457fa629fb0f8cf9ee6988e813f268195fa24524aacff9663",
-      "downloadBytes": 126400854,
+      "archiveSha256": "570d412b7041bacc1cb7e01b2468518cf4c87540e0342662f4d3ae5670aceac3",
+      "downloadBytes": 145660645,
       "originals": {},
       "fromAuthor": []
     },
