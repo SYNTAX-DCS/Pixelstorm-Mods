@@ -64,7 +64,7 @@ only matters on a server that checks your files (see below).
 | GBU-39 SDB bomb, downloaded from Haack (see below; optional, Modern F-15E users skip it) | Haack |
 | Modern Missiles: AIM-120D and AIM-9X-2+ (adapted for DCS 2.9.32, see below) | Nightstorm |
 
-The packed aircraft come to 10,934 files, 31.76 GB once installed, 20.45 GB to download. You do
+The packed aircraft come to 11,150 files, 32.46 GB once installed, 20.93 GB to download. You do
 not have to take all of them; tick only the ones you want.
 
 **These aircraft are their authors' work, not ours.** They are packed here as their authors
@@ -157,26 +157,40 @@ and 40. Flying any of them needs the F-16C module.
 
 The Sufa is built on ED's F-16C, so unlike the other aircraft here it goes into your DCS
 installation. It replaces two of ED's files there, the F-16C's two `entry.lua` files, which is
-how the new aircraft get added. If DCS is in `C:\Program Files`, Windows asks for permission
-when you press Apply. Disable All puts ED's two files back. While it is on, a server that checks your files can refuse you
+how the new aircraft get added. It also adds three of DCMii's DLLs with the three scripts that
+start them (see below), and two weapon pictures for the Mission Editor. If DCS is in
+`C:\Program Files`, Windows asks for permission when you press Apply. Disable All puts ED's two
+files back and takes the rest out. While it is on, a server that checks your files can refuse you
 (see below).
 
-The pack's copy is DCMii's 4.3.2. All nine jets load DCS's own DTC cartridges, and they can
-carry DCS's own AN/AAQ-33 Sniper pod as well as the Litening. The Block 40 and 42 are new in
-4.3, and like the real ones they have no conformal fuel tanks. A two-seater with a pair of wing
-tanks carries the real F-16D's total fuel, 625 kg less than a single-seater. That only holds for
-loadouts built fresh: old missions and saved loadouts keep the single-seat figure. It has these
-differences:
+The pack's copy is DCMii's 5.0.1. All nine jets load DCS's own DTC cartridges, and they can
+carry DCS's own AN/AAQ-33 Sniper pod as well as the Litening. Version 5 adds DCMii's own JSOW B
+and C, SPICE-2000, Python-5, AIM-7M, AIM-120C-8 and AIM-120D-3. They are separate weapons, so the
+ones other aircraft carry stay as they are. The Block 40 and 42 have no conformal fuel tanks,
+like the real ones, and on the other jets the conformal tanks now add their fuel to the internal
+tanks.
 
-- DCMii's rework of the standard F-16C is left out, its cockpit and exterior model included, so
-  a stock F-16C stays as ED made it.
-- DCMii's native code is left out: the DLLs that come with it. Without them the GBU-39 and
-  GBU-53 are not offered, and the cockpit features that run on that code stay off.
+**Version 5 checks in with DCMii.** Its three DLLs sit in the F-16C's `bin` folder, and three
+scripts in DCS's own `Scripts\Hooks` folder start them every time DCS starts:
+
+- `DCMII_Entry.dll` asks DCMii's server, verify.dcmii.de, whether this release is cleared, and
+  keeps the signed answer on your PC. The Sufa's displays only come on once that check has
+  passed.
+- `DCMII_Weapons.dll` and `DCMII_CFT_Fuel.dll` add the new weapons and the conformal tanks' fuel
+  to the F-16C's own code while DCS runs. Like the check, they load whatever you fly.
+
+It has these differences from DCMii's own download:
+
+- DCMii's rework of the standard F-16C is left out, its cockpit, exterior model, preset loadouts
+  and special options included, so a stock F-16C's files stay as ED made them.
+- PoBIt's F16V code, which comes inside DCMii's download, is left out, and so are the weapons
+  that need it: the GBU-39, GBU-53, AGM-88E and GBU-62 are not offered.
 - The crew sync for two pilots in one jet is left out, because it replaces one of DCS's own
   multiplayer scripts. So are the rear-seat HUD repeater, which is a DLL, and the crew-figure
-  script DCMii puts in DCS's own `Scripts\Hooks` folder. The pack's copy is for one pilot per jet.
-- DCMii's optional add-ons are left out: SPICE-2000, AGM-154B, Python-5, Modern AMRAAM, WarHUD,
-  the AN/AAQ-33 pod and the PW-229 engine sounds.
+  script DCMii puts in `Scripts\Hooks`. The pack's copy is for one pilot per jet.
+- DCMii's optional WarHUD and AN/ALR-93 packages are left out, and so are its separate liveries
+  download and the PW-229 engine sounds. The sounds replace the F-16's own sound set, so a stock
+  F-16C would sound like them too.
 - Nine cockpit textures are renamed and two fuel tank textures are left out. They had the same
   names as DCS's own, so they could repaint the stock F-16C's cockpit and fuel tanks.
 

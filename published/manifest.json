@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "1.5.12",
-  "publishedUtc": "2026-12-02T22:17:13.7730202Z",
+  "packVersion": "1.5.13",
+  "publishedUtc": "2026-12-09T16:21:22.0467852Z",
   "baseUrl": "https://github.com/SYNTAX-DCS/Pixelstorm-Mods/releases/download/pack-1.2.0",
   "mods": [
     {
@@ -366,40 +366,50 @@
       "id": "f-16i-sufa",
       "name": "F-16I Sufa (DCMii)",
       "author": "DCMii",
-      "version": "4.3.2",
-      "summary": "DCMii\u0027s F-16I Sufa, with eight F-16D two-seaters, among them the Barak and the USAF Block 40 and 42, all with DCS\u0027s own DTC cartridges and the Sniper pod. The pack\u0027s copy leaves out DCMii\u0027s changes to the standard F-16C, so the stock Viper stays as ED made it. It goes into your DCS installation, so press Disable All before you join a server that checks your files. Flying one needs the F-16C module.",
+      "version": "5.0.1",
+      "summary": "DCMii\u0027s F-16I Sufa V5, with eight F-16D two-seaters, among them the Barak and the USAF Block 40 and 42, all with DCS\u0027s own DTC cartridges and the Sniper pod. V5 adds DCMii\u0027s own JSOW B and C, SPICE-2000, Python-5, AIM-7M and two newer AMRAAMs. It also brings three of DCMii\u0027s DLLs: one checks in with DCMii\u0027s server (verify.dcmii.de) when DCS starts, and the Sufa\u0027s displays only come on once that check has passed; the other two add the new weapons and the conformal tanks\u0027 fuel to ED\u0027s F-16C code while DCS runs. The pack\u0027s copy leaves out DCMii\u0027s changes to the standard F-16C\u0027s files, so the stock Viper stays as ED made it. It goes into your DCS installation, so press Disable All before you join a server that checks your files. Flying one needs the F-16C module.",
       "targets": [
         "Install/CoreMods/aircraft/F-16C",
-        "Install/Mods/aircraft/F-16C"
+        "Install/Mods/aircraft/F-16C",
+        "Install/Scripts/Hooks/DCMII_Entry.lua",
+        "Install/Scripts/Hooks/DCMII_Weapons.lua",
+        "Install/Scripts/Hooks/DCMII_CFT_Fuel.lua",
+        "Install/MissionEditor/data/images/Loadout/Weapon/DCMII_Python5.png",
+        "Install/MissionEditor/data/images/Loadout/Weapon/DCMII_Spice2000.png"
       ],
       "requires": [],
       "selfId": "",
-      "bytes": 8129544090,
-      "files": 3925,
+      "bytes": 8884994999,
+      "files": 4141,
       "parts": [
         {
-          "name": "f-16i-sufa-1.5.10.zip.part01",
+          "name": "f-16i-sufa-1.5.13.zip.part01",
           "bytes": 1610612736,
-          "sha256": "4a35893513960b2efd06a7f25cf51e7d27e06f3267be47e4d52edebc2829cd72"
+          "sha256": "28c097b38cba08a1f00c4eab29cc01e33f7f0b58dc1189c4ffef49cd0bb37bae"
         },
         {
-          "name": "f-16i-sufa-1.5.10.zip.part02",
+          "name": "f-16i-sufa-1.5.13.zip.part02",
           "bytes": 1610612736,
-          "sha256": "4ba2fa0a9d4c2bc71e580104d6535e01a8639b5495f3ad3c175bdf9ab0f4a345"
+          "sha256": "f1d25ce3016dc7e6008c1686c541b4a27b60a242de54aad14ddb229b1a25b5e9"
         },
         {
-          "name": "f-16i-sufa-1.5.10.zip.part03",
+          "name": "f-16i-sufa-1.5.13.zip.part03",
           "bytes": 1610612736,
-          "sha256": "152d8bea306871ca7ae86da17a3129593fc6714a443845b68d45df3b625e0907"
+          "sha256": "435ea0986f79a4c1e27d7c616008ac292d2b04db7d18023dc124150d2c0bf0ee"
         },
         {
-          "name": "f-16i-sufa-1.5.10.zip.part04",
-          "bytes": 1602736577,
-          "sha256": "5f4da6bdc4bdebd4dfd2865735d0b07b88514d14af4cb77ebd98960c61fb265d"
+          "name": "f-16i-sufa-1.5.13.zip.part04",
+          "bytes": 1610612736,
+          "sha256": "7003042edec2428ed8e34efc0610977ffdbf84b61689711839cc953a108f2899"
+        },
+        {
+          "name": "f-16i-sufa-1.5.13.zip.part05",
+          "bytes": 503197509,
+          "sha256": "2b09db97fcc9719f3459d55bb3457e0e9b57300eede3ac56fed33300492e81f5"
         }
       ],
-      "archiveSha256": "a835e1e11c13b816534a2ea21343eae5f0e7a96fd051416f1164f2a42dd2e951",
-      "downloadBytes": 6434574785,
+      "archiveSha256": "2d818cb66724c27e1029a5537d455900a64ccb418423f6716bb641e9e1a48d3d",
+      "downloadBytes": 6945648453,
       "originals": {
         "CoreMods/aircraft/F-16C/entry.lua": "dbe9622fe96baeda5ce9d676999ea57e97df9ad562b0f75ec666d47d484bd62c",
         "Mods/aircraft/F-16C/entry.lua": "32b6a51f7a3a72a0a5c1a612d81a4681b177ac5d47b35bd384a6c69a5aedd960"
