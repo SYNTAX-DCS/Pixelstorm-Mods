@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "packVersion": "1.5.13",
-  "publishedUtc": "2026-12-09T16:21:22.0467852Z",
+  "packVersion": "1.5.14",
+  "publishedUtc": "2026-12-15T15:08:57.9994414Z",
   "baseUrl": "https://github.com/SYNTAX-DCS/Pixelstorm-Mods/releases/download/pack-1.2.0",
   "mods": [
     {
@@ -207,8 +207,8 @@
     {
       "id": "rafale-fr3d",
       "name": "Rafale B, C, M and BM",
-      "author": "FR-3D Studio",
-      "version": "2.0",
+      "author": "FR-3D Studio, 2.01 patch by Kenan Palangich",
+      "version": "2.01",
       "summary": "Four Rafales beside the stock Hornet, carrying ED\u0027s standard weapons. Everyone can see them; flying one needs the F/A-18C module.",
       "targets": [
         "Mods/aircraft/Rafale FR-3D",
@@ -216,17 +216,22 @@
       ],
       "requires": [],
       "selfId": "Rafale FR-3D Studio",
-      "bytes": 2569282701,
-      "files": 1769,
+      "bytes": 4498966589,
+      "files": 2260,
       "parts": [
         {
-          "name": "rafale-fr3d-1.5.7.zip.part01",
-          "bytes": 1388478058,
-          "sha256": "3d47b8f697c9d78fc6ac263171e79ec4c7e0d840f19b07616654eb03c128a9c0"
+          "name": "rafale-fr3d-1.5.14.zip.part01",
+          "bytes": 1610612736,
+          "sha256": "6e916f9f437544f3937e34e4e992f8230974281a9fb65f772409c45f44f17263"
+        },
+        {
+          "name": "rafale-fr3d-1.5.14.zip.part02",
+          "bytes": 381385217,
+          "sha256": "edc8d60aefd33af2da8c78fa42abf5f46d7ad39523adef512cda7181d65722a0"
         }
       ],
-      "archiveSha256": "3d47b8f697c9d78fc6ac263171e79ec4c7e0d840f19b07616654eb03c128a9c0",
-      "downloadBytes": 1388478058,
+      "archiveSha256": "a6bfef174c22402e653b047629226724df54acf676fd8df60594b0e5492a5428",
+      "downloadBytes": 1991997953,
       "originals": {},
       "fromAuthor": []
     },

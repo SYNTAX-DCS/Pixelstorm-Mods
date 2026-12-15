@@ -53,7 +53,7 @@ only matters on a server that checks your files (see below).
 | F-22A Raptor (MK II EFM) | GrinnelliDesigns, EFM by BHOOP Studios |
 | F-15EX Eagle II and F-15IA (needs the F-15E module for its model, see below) | Spino and team |
 | Su-34 Red Flag Fighters | awentyy, alexey1111 |
-| Rafale B, C, M and BM | FR-3D Studio |
+| Rafale B, C, M and BM | FR-3D Studio, 2.01 patch by Kenan Palangich |
 | Rafale engine sounds (optional) | FR-3D Studio |
 | A400M Atlas (tanker) | FR-3D Studio |
 | A330 MRTT Phenix (tanker) | FR-3D Studio |
@@ -64,7 +64,7 @@ only matters on a server that checks your files (see below).
 | GBU-39 SDB bomb, downloaded from Haack (see below; optional, Modern F-15E users skip it) | Haack |
 | Modern Missiles: AIM-120D and AIM-9X-2+ (adapted for DCS 2.9.32, see below) | Nightstorm |
 
-The packed aircraft come to 11,150 files, 32.46 GB once installed, 20.93 GB to download. You do
+The packed aircraft come to 11,641 files, 34.26 GB once installed, 21.49 GB to download. You do
 not have to take all of them; tick only the ones you want.
 
 **These aircraft are their authors' work, not ours.** They are packed here as their authors
@@ -110,8 +110,14 @@ alone:
   too.
 - A few fixes for this setup: the joystick bindings, some cockpit textures, and where the ATFLIR
   pod hangs.
-- It's FR-3D's version 2.0. Their flight manual comes with it, in English and French: look in
-  your Saved Games DCS folder under `Mods\aircraft\Rafale FR-3D Player\Doc`.
+- It's version 2.01: Kenan Palangich's patch over FR-3D's Rafale, released with FR-3D's
+  permission. It reworks the cockpit displays, adds the GEN SAFETY switch and a rear-seat HUD in
+  the B and BM, and brings colour maps for five theatres. His DTC page is in too: a DTC button on
+  the side displays opens the data transfer page, where you load a cartridge.
+- The flight manual (English and French), Kenan's README and his list of changes come with it:
+  look in your Saved Games DCS folder under `Mods\aircraft\Rafale FR-3D Player\Doc`.
+- The 2.01 patch also adds mixed MICA and Meteor racks. They stay off here, like the rest of the
+  French weapons, so the Rafale's loadouts are the same as before.
 
 ### The F-15EX
 
